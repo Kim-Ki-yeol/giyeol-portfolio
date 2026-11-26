@@ -13,7 +13,7 @@ export const troubleshooting = {
     {
       "title": "OAuth Callback URI 불일치",
       "problem": "배포 환경에서 GitHub App 설치 후 localhost로 이동하는 문제가 발생했습니다.",
-      "cause": "현재 호스트와 등록된 Callback URI가 일치하지 않을 수 있었습니다.",
+      "cause": "배포 환경의 호스트와 등록된 Callback URI가 일치하지 않을 가능성이 있었습니다.",
       "solution": "배포 Callback URI를 지정하고 authorize 요청과 token 교환에 동일한 URI를 사용하도록 구성했습니다. OAuth state에 URI를 보관해 재사용했습니다.",
       "result": "발표 자료 기준 URI 재사용 로직을 테스트로 확인했습니다.",
       "lesson": "OAuth 인증 요청과 토큰 교환의 Redirect URI 일관성이 중요합니다."
@@ -49,7 +49,7 @@ export const troubleshooting = {
       title: 'PostgreSQL Cross-Region Read Replica 생성 실패',
       problem: '서울 Primary RDS를 바탕으로 도쿄 리전의 Read Replica를 생성하는 Terraform Apply 단계에서 오류가 발생했습니다.',
       cause: 'Secrets Manager 자동 비밀번호 관리 방식의 제약, Terraform Provider 설정 간 충돌, 대상 리전의 KMS Key 미지정이 복합적으로 영향을 주었습니다.',
-      solution: '비밀번호 관리 방식을 Password 방식으로 조정하고 충돌하는 설정을 제거했습니다. 또한 도쿄 리전에서 사용할 KMS Key를 명시해 Cross-Region 암호화 조건을 맞췄습니다.',
+      solution: '비밀번호 관리 방식을 직접 지정하는 방식으로 변경하고 충돌하는 설정을 제거했습니다. 또한 도쿄 리전에서 사용할 KMS Key를 명시해 Cross-Region 암호화 조건을 맞췄습니다.',
       result: 'Read Replica 생성에 필요한 인증·암호화 조건을 충족하는 인프라 구성을 완료했습니다.',
       lesson: '멀티 리전 데이터베이스는 소스와 대상 리전의 Provider 및 KMS 설정을 함께 점검해야 합니다.'
     },
@@ -58,7 +58,7 @@ export const troubleshooting = {
       problem: 'DNS Failover 이후 복구 여부를 확인하는 Health Check 요청이 HTTP 403을 반환해 서비스 복구 검증과 RTO 측정이 어려웠습니다.',
       cause: '초기에는 Cloudflare WAF 차단을 의심했지만 Security Events에서 차단 기록이 확인되지 않았습니다. 따라서 Cloudflare, DNS, ALB, Ingress로 이어지는 요청 경로를 단계별로 점검해야 했습니다.',
       solution: 'Cloudflare부터 DNS, ALB, Ingress까지 요청 흐름을 순서대로 확인하고 /health 경로의 예외 규칙 및 로그를 추가해 원인 확인과 복구 검증이 가능하도록 개선했습니다.',
-      result: 'DR 복구 검증 및 RTO 측정 로직을 안정화하고, 문제가 발생한 구간을 더 빠르게 확인할 수 있는 운영 구조로 개선했습니다.',
+      result: 'DR 복구 검증 및 RTO 측정 로직을 개선하고, 로그를 통해 문제가 발생한 구간을 확인할 수 있도록 구성했습니다.',
       lesson: '403 응답만으로 WAF를 원인으로 단정하지 않고, 실제 요청이 통과하는 계층을 나눠 확인해야 합니다.'
     }
   ],

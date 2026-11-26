@@ -7,8 +7,8 @@ export function Home() {
     <section class="hero">
       <div class="hero-copy">
         <span class="pill">Cloud / DevOps Engineer</span>
-        <h1>클라우드 인프라로<br>더 나은 서비스를 만드는<br>엔지니어, <em>김기열</em>입니다.</h1>
-        <p>Terraform으로 인프라를 코드화하고,<br>GitHub Actions로 배포와 복구를 자동화합니다.<br>문제의 원인을 끝까지 추적하는 엔지니어를 지향합니다.</p>
+        <h1>안정적인 인프라를 구축하고<br>운영의 효율성을 높이는<br>엔지니어, <em>김기열</em>입니다.</h1>
+        <p>AWS와 Terraform으로 인프라를 구축하고,<br>CI/CD와 재해 복구 절차를 자동화합니다.<br>문제의 원인을 분석하고 지속적으로 개선합니다.</p>
         <div class="actions">
           ${link('/projects', '프로젝트 둘러보기 ↗', 'btn primary')}
           ${link('/experience', '학력 및 수상 보기 ↗', 'btn secondary')}

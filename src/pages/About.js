@@ -8,8 +8,8 @@ export function About() {
       <section class="card about-text">
         <span class="eyebrow">Hello, I’m Giyeol.</span>
         <h2>구축에서 끝나지 않고<br>운영과 복구까지 고민합니다.</h2>
-        <p>KT Cloud 클라우드 인프라 전문가 양성 과정에서 AWS, Terraform, GitHub Actions를 활용해 인프라와 운영 작업을 자동화했습니다. AI-SRE Console 프로젝트에서는 서울·도쿄 멀티 리전 환경과 DR Failover 검증 Workflow를 구축하고, EKS·RDS·Health Check 문제를 해결했습니다.</p>
-        <p>Warm Standby 프로젝트에서는 Terraform State와 Route53 Failover를 다뤘고, K3s 프로젝트에서는 Bastion Host의 Self-hosted Runner로 Private Subnet 배포 문제를 해결했습니다.</p>
+        <p>KT Cloud 클라우드 인프라 전문가 양성 과정에서 AWS 기반 인프라 구축과 Terraform을 활용한 IaC, GitHub Actions 기반 CI/CD를 경험했습니다. AI-SRE Console 프로젝트에서는 서울·도쿄 멀티 리전 인프라와 재해 복구 자동화를 담당하며 운영 과정에서 발생한 문제를 분석하고 해결했습니다.</p>
+        <p>Warm Standby와 K3s 프로젝트를 통해 인프라 상태 관리, 장애 전환 및 내부 네트워크 배포 경험을 쌓았습니다. 최근에는 아주대학교 AI 교육 과정에서 LangChain, RAG, AI Agent를 학습하고 서비스 개발에 적용하며 자동화 역량을 확장하고 있습니다.</p>
         <div class="inline-tags"><span>IaC</span><span>CI/CD</span><span>Disaster Recovery</span><span>Troubleshooting</span></div>
       </section>
       <section class="card profile-card">
@@ -24,10 +24,10 @@ export function About() {
     </div>
     <div class="four-grid">
       ${[
-        ['Cloud Infrastructure', 'AWS 멀티 리전 및 EKS 인프라 구축'],
-        ['IaC & Automation', 'Terraform과 GitHub Actions 운영 자동화'],
-        ['Disaster Recovery', 'DNS Failover 및 복구 검증'],
-        ['Problem Solving', '장애 원인 분석과 재발 방지 절차 개선']
+        ['Cloud Infrastructure', 'AWS 기반 멀티 리전 및 EKS 인프라 구축'],
+        ['IaC & Automation', 'Terraform 기반 IaC 및 CI/CD 자동화'],
+        ['Disaster Recovery', 'DNS Failover 구성 및 복구 절차 검증'],
+        ['Problem Solving', '장애 원인 분석 및 운영 절차 개선']
       ].map(([title, description]) => `
         <div class="card mini-feature">
           <h3>${title}</h3>

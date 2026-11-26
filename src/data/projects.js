@@ -21,7 +21,7 @@ export const projects = [
       'Cloudflare'
     ],
     image:'ai-sre-architecture.png',
-    intro:'서울·도쿄 멀티 리전 인프라를 코드로 관리하고, DNS Failover 및 복구 검증을 자동화한 클라우드 운영 플랫폼 프로젝트입니다.',
+    intro:'서울·도쿄 AWS 멀티 리전 인프라를 Terraform으로 관리하고, 장애 발생 시 DNS 전환과 서비스 복구 검증을 자동화한 클라우드 운영 플랫폼입니다.',
     tasks:[
       'Terraform으로 VPC, EKS, ALB, RDS 인프라 구성',
       'GitHub Actions 운영 및 DR Workflow 구현',
@@ -52,7 +52,7 @@ export const projects = [
     ],
     results:[
       '서울·도쿄 AWS 멀티 리전 인프라를 Terraform으로 구성',
-      'Terraform Output 기반 동적 조회로 운영 Workflow 하드코딩 의존성 감소',
+      'Terraform Output 기반 리소스 정보 자동 조회로 운영 Workflow의 수동 설정 및 하드코딩 의존성 감소',
       '사전 점검 → Failover → 복구 검증 → Failback Workflow 연결'
     ],
     links:[
@@ -99,7 +99,7 @@ export const projects = [
       }
     ],
 
-    intro:'온프레미스 Active 환경과 AWS Standby 환경을 연결해 장애 시 트래픽을 전환하는 하이브리드 클라우드 DR 프로젝트입니다.',
+    intro:'온프레미스 운영 환경과 AWS 대기 환경을 연결하고, 장애 발생 시 트래픽 전환과 애플리케이션 복구를 검증한 하이브리드 클라우드 DR 프로젝트입니다.',
     tasks:[
       'Terraform 모듈화로 AWS VPC·EKS·ALB 인프라 구성',
       'S3 Backend와 DynamoDB Lock 기반 State 협업 환경 구성',
@@ -126,7 +126,7 @@ export const projects = [
     results:[
       '재사용 가능한 Terraform 모듈 기반 IaC 환경 구축',
       'Warm Standby 기반 서비스 전환 시나리오 검증',
-      'GitOps 기반 DR 클러스터 배포 동기화'
+      'ArgoCD 기반 DR 클러스터 애플리케이션 배포 동기화'
     ],
     links:[
       [
@@ -154,7 +154,7 @@ export const projects = [
       'GitHub Actions'
     ],
     image:'k3s-architecture.png',
-    intro:'AWS 환경에 K3s 클러스터를 구성하고, Git Push부터 Docker 이미지 빌드 및 Private Subnet 배포까지 자동화했습니다.',
+    intro:'AWS 기반 K3s 환경에서 Git Push부터 Docker 이미지 빌드, 이미지 등록 및 Private Subnet 배포까지 자동화한 프로젝트입니다.',
     tasks:[
       'GitHub Actions CI/CD Pipeline 구축',
       'Bastion Host에 Self-hosted Runner 구성',
@@ -176,7 +176,7 @@ export const projects = [
     results:[
       'Git Push 이후 Docker Build와 배포 작업 자동화',
       'Private 서버를 외부에 노출하지 않고 배포 환경 구성',
-      'GitHub Actions와 Ansible 연계 운영 경험 확보'
+      'GitHub Actions와 Ansible을 연계한 내부 노드 자동 배포 구현'
     ],
     links:[
       [
@@ -204,7 +204,7 @@ export const projects = [
       'DUR API'
     ],
     image:'dur-architecture.png',
-    intro:'공공데이터 DUR API를 활용해 의약품 정보를 조회하고 복약 이력을 관리하는 서비스 프로젝트입니다.',
+    intro:'공공데이터 DUR API를 활용해 의약품 정보를 조회하고 사용자의 복약 이력을 관리할 수 있도록 구현한 애플리케이션입니다.',
     tasks:[
       'DUR API 기반 의약품 정보 조회',
       '프론트엔드 화면 및 사용자 복약 정보 조회 기능 구현',
@@ -215,7 +215,7 @@ export const projects = [
     results:[
       '한신대학교 AI/SW 캡스톤디자인 장려상 (2025.11)',
       '한국디지털콘텐츠학회 대학생 논문경진대회 동상 (2025.07)',
-      '공공데이터 API 및 프론트엔드·백엔드 연동 경험'
+      '공공데이터 API와 사용자 화면, 백엔드 기능 연동'
     ],
     videos:[
       { title:'DUR 복약 관리 애플리케이션 시연', url:'https://youtu.be/1nsi5mLB4s0' }
@@ -248,7 +248,7 @@ export const projects = [
       "Vercel"
     ],
     "image": "issueflow-architecture.png",
-    "intro": "GitHub 이슈의 반복적인 분류와 관리 작업을 개선하기 위해 개발한 서비스입니다. AI 분석과 GitHub 변경을 분리하고 사용자가 승인한 라벨과 댓글만 반영하도록 설계했습니다. Vercel 배포 경험이 있으며 현재는 로컬 SQLite 환경에서 시연합니다.",
+    "intro": "GitHub 이슈의 반복적인 분류와 관리 작업을 개선하기 위해 개발한 서비스입니다. AI 분석과 GitHub 변경을 분리하고 사용자가 승인한 라벨과 댓글만 반영하도록 설계했습니다. Vercel과 Neon PostgreSQL을 활용한 배포 경험이 있으며, 현재 공개 배포는 종료하고 로컬 SQLite 환경에서 시연합니다.",
     "tasks": [
       "GitHub App OAuth 인증 및 설치·저장소 접근 권한 확인",
       "저장소 생성 및 이슈 등록·수정·닫기·재열기, 댓글 관리",
@@ -263,7 +263,7 @@ export const projects = [
       "실제 GitHub 계정에서 저장소 생성, 이슈 등록, AI 분석 및 승인 반영 검증",
       "실제 GitHub 라벨·댓글 반영과 Discord 알림 수신 확인",
       "발표 자료 기준 Python unittest 45건 통과 (Mock 및 단위 테스트)",
-      "Vercel 배포 경험 및 로컬 SQLite 시연 환경 구성"
+      "Vercel·Neon PostgreSQL 배포 환경 구성 및 로컬 SQLite 시연 환경 검증"
     ],
     "videos": [
       {
