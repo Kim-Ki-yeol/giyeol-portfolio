@@ -3,7 +3,7 @@ import { layout } from './components/layout.js';
 import { projects } from './data/projects.js';
 import { Home } from './pages/Home.js';
 import { About } from './pages/About.js';
-import { Projects, projectCard } from './pages/Projects.js';
+import { Projects, projectSections } from './pages/Projects.js';
 import { ProjectDetail } from './pages/ProjectDetail.js';
 import { Skills } from './pages/Skills.js';
 import { Experience } from './pages/Experience.js';
@@ -39,15 +39,11 @@ function render() {
       button.classList.add('active');
 
       const filter = button.dataset.filter;
-      const filtered = filter === 'all'
-        ? projects
-        : filter === 'app'
-          ? projects.filter((item) => item.id === 'dur')
-          : filter === 'cloud'
-            ? projects.filter((item) => item.id !== 'dur')
-            : projects.filter((item) => item.id !== 'dur');
-
-      document.getElementById('project-grid').innerHTML = filtered.map(projectCard).join('');
+      const filtered = filter === 'all' ? projects : projects.filter(item => {
+        const categories = item.filters || (item.id === 'dur' ? ['app'] : ['cloud', 'automation']);
+        return categories.includes(filter);
+      });
+      document.getElementById('project-grid').innerHTML = projectSections(filtered);
     });
   });
 

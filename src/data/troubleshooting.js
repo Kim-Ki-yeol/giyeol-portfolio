@@ -1,6 +1,32 @@
 // 실제 포트폴리오에 기재된 문제/원인/해결/결과를 기준으로 작성했습니다.
 // 명령어와 로그는 확인된 것만 넣고, 예시를 실제 실행 기록처럼 표시하지 않습니다.
 export const troubleshooting = {
+  "issueflow-ai": [
+    {
+      "title": "GitHub App 미설치로 저장소 생성 403 오류",
+      "problem": "다른 GitHub 계정으로 로그인한 후 저장소 생성 요청이 거부되었습니다.",
+      "cause": "OAuth 로그인만으로 GitHub App 설치 및 저장소 접근 권한이 부여되지는 않았습니다.",
+      "solution": "현재 사용자의 설치 목록을 조회하고 공식 설치 링크와 설치 후 재확인 기능을 추가했습니다.",
+      "result": "미설치, 설치됨, 접근 가능한 저장소 없음, 조회 오류를 구분하도록 개선했습니다.",
+      "lesson": "사용자 인증과 리소스 접근 권한을 별도로 확인해야 합니다."
+    },
+    {
+      "title": "OAuth Callback URI 불일치",
+      "problem": "배포 환경에서 GitHub App 설치 후 localhost로 이동하는 문제가 발생했습니다.",
+      "cause": "현재 호스트와 등록된 Callback URI가 일치하지 않을 수 있었습니다.",
+      "solution": "배포 Callback URI를 지정하고 authorize 요청과 token 교환에 동일한 URI를 사용하도록 구성했습니다. OAuth state에 URI를 보관해 재사용했습니다.",
+      "result": "발표 자료 기준 URI 재사용 로직을 테스트로 확인했습니다.",
+      "lesson": "OAuth 인증 요청과 토큰 교환의 Redirect URI 일관성이 중요합니다."
+    },
+    {
+      "title": "연동 해제 버튼 무반응",
+      "problem": "OpenAI 및 Discord 연동 해제 버튼을 눌러도 동작하지 않았습니다.",
+      "cause": "기존 해제 함수와 버튼 사이의 click 이벤트 연결이 누락되었습니다.",
+      "solution": "두 버튼에 이벤트 리스너를 연결하고 확인·취소·API 요청·상태 갱신 회귀 검사를 추가했습니다.",
+      "result": "Mock 및 브라우저 검사로 해제 흐름을 확인했습니다.",
+      "lesson": "API 구현뿐 아니라 UI 이벤트 연결과 상태 갱신까지 검증해야 합니다."
+    }
+  ],
   'ai-sre': [
     {
       title: 'EKS 재생성 후 Kubernetes 리소스 유실',

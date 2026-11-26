@@ -1393,3 +1393,11 @@ dialog button {
 .video-card-body{padding:22px}
 .video-card-body h3{font-size:20px;line-height:1.5;margin:0 0 12px}
 @media(max-width:720px){.video-grid{grid-template-columns:1fr}.video-card-body{padding:18px}}
+
+/* 프로젝트 구분 및 시연 영상 */
+.project-group + .project-group { margin-top: 42px; }
+.project-group h2 { margin: 0 0 18px; font-size: 24px; }
+.project-group h2 span { font-size: 14px; font-weight: 500; opacity: .7; margin-left: 8px; }
+.project-repository { margin-top: 18px; }
+.video-grid-embedded { grid-template-columns: minmax(0, 1fr); }
+.demo-embed { display: block; width: 100%; aspect-ratio: 16/9; border: 0; background: #111827; }

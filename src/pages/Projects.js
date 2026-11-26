@@ -22,6 +22,19 @@ export function projectCard(project) {
   `;
 }
 
+export function projectSections(items) {
+  const groups = [
+    ['Main Projects', items.filter(item => item.category !== 'mini')],
+    ['Mini Projects', items.filter(item => item.category === 'mini')]
+  ];
+  return groups.filter(([, list]) => list.length).map(([title, list]) => `
+    <section class="project-group">
+      <h2>${title} <span>${list.length}개</span></h2>
+      <div class="projects-grid">${list.map(projectCard).join('')}</div>
+    </section>
+  `).join('') || '<p>해당하는 프로젝트가 없습니다.</p>';
+}
+
 export function Projects() {
   return `
     ${heading('Projects', '직접 구현하고 해결한<br>프로젝트들입니다.', '카드를 누르면 아키텍처와 트러블슈팅 전체 내용을 볼 수 있습니다.')}
@@ -31,8 +44,8 @@ export function Projects() {
       <button class="filter" data-filter="automation">자동화 / CI·CD</button>
       <button class="filter" data-filter="app">애플리케이션</button>
     </div>
-    <div class="projects-grid" id="project-grid">
-      ${projects.map(projectCard).join('')}
+    <div id="project-grid">
+      ${projectSections(projects)}
     </div>
   `;
 }

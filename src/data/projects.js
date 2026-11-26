@@ -221,5 +221,58 @@ export const projects = [
       { title:'DUR 복약 관리 애플리케이션 시연', url:'https://youtu.be/1nsi5mLB4s0' }
     ],
     links:[['GitHub Repository', 'https://github.com/medi-talk/Medi_Talk_application.git']]
+  },
+  {
+    "id": "issueflow-ai",
+    "category": "mini",
+    "filters": [
+      "app",
+      "automation"
+    ],
+    "title": "IssueFlow AI",
+    "subtitle": "AI 기반 GitHub 이슈 관리 및 분석 플랫폼",
+    "period": "2026.11",
+    "team": "개인 프로젝트",
+    "role": "서비스 설계, 프론트엔드·백엔드 개발, 외부 API 연동 및 배포",
+    "tags": [
+      "Python",
+      "Flask",
+      "LangChain",
+      "OpenAI",
+      "GitHub API",
+      "JavaScript",
+      "Pydantic",
+      "SQLite",
+      "Neon PostgreSQL",
+      "Discord",
+      "Vercel"
+    ],
+    "image": "issueflow-architecture.png",
+    "intro": "GitHub 이슈의 반복적인 분류와 관리 작업을 개선하기 위해 개발한 서비스입니다. AI 분석과 GitHub 변경을 분리하고 사용자가 승인한 라벨과 댓글만 반영하도록 설계했습니다. Vercel 배포 경험이 있으며 현재는 로컬 SQLite 환경에서 시연합니다.",
+    "tasks": [
+      "GitHub App OAuth 인증 및 설치·저장소 접근 권한 확인",
+      "저장소 생성 및 이슈 등록·수정·닫기·재열기, 댓글 관리",
+      "검색·필터·정렬, 담당자·우선순위 관리, 칸반 및 일괄 작업",
+      "LangChain과 Pydantic을 활용한 GPT 구조화 분석: 유형, 우선순위, 요약, 추정 원인 및 해결 방향",
+      "사용자 승인 기반 라벨 및 AI 댓글 반영, 성공·부분 성공·실패 이력 관리",
+      "GitHub 반영 성공 후 선택적 Discord Webhook 알림 및 실패 재시도",
+      "Fernet 암호화 및 GitHub 사용자 ID 기반 설정·분석 이력 분리",
+      "로컬 SQLite와 Vercel 배포용 Neon PostgreSQL 환경 분리"
+    ],
+    "results": [
+      "실제 GitHub 계정에서 저장소 생성, 이슈 등록, AI 분석 및 승인 반영 검증",
+      "실제 GitHub 라벨·댓글 반영과 Discord 알림 수신 확인",
+      "발표 자료 기준 Python unittest 45건 통과 (Mock 및 단위 테스트)",
+      "Vercel 배포 경험 및 로컬 SQLite 시연 환경 구성"
+    ],
+    "videos": [
+      {
+        "title": "IssueFlow AI 전체 기능 시연 (5분 11초)",
+        "url": "https://youtu.be/-7l6Vuy_u2w"
+      }
+    ],
+    "videoIntro": "실제 GitHub 이슈 관리, AI 분석 결과 및 Discord 알림을 확인할 수 있는 시연 영상입니다.",
+    "embedVideo": false,
+    "repository": "https://github.com/Kim-Ki-yeol/IssueFlow-AI"
   }
 ];

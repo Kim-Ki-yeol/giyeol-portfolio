@@ -1,4 +1,5 @@
 import { asset, link } from '../components/layout.js';
+import { projects } from '../data/projects.js';
 import { profile } from '../data/profile.js';
 
 export function Home() {
@@ -29,7 +30,7 @@ export function Home() {
         <h2>인프라를 구축하고,<br>운영을 자동화합니다.</h2>
       </div>
       <div class="home-bottom-actions">
-        ${link('/projects', '4개 프로젝트 살펴보기 ↗', 'text-link')}
+        ${link('/projects', `${projects.length}개 프로젝트 살펴보기 ↗`, 'text-link')}
         ${link('/about', '소개 더 알아보기 ↗', 'text-link')}
       </div>
     </section>

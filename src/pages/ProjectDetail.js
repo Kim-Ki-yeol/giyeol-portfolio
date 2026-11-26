@@ -154,15 +154,18 @@ function videoGallery(project) {
       <h2>프로젝트 시연 영상</h2>
 
       <p class="section-intro">
-        영상으로 실제 구축 및 장애 복구 과정을 확인할 수 있습니다.
+        ${escapeHtml(project.videoIntro || '영상으로 실제 구축 및 장애 복구 과정을 확인할 수 있습니다.')}
       </p>
 
-      <div class="video-grid">
+      <div class="video-grid ${project.embedVideo ? 'video-grid-embedded' : ''}">
         ${project.videos.map((video) => {
           const videoId = getYouTubeId(video.url);
 
           return `
             <article class="card video-card">
+              ${project.embedVideo && /^[a-zA-Z0-9_-]{11}$/.test(videoId) ? `
+                <iframe class="demo-embed" src="https://www.youtube-nocookie.com/embed/${videoId}" title="${escapeHtml(video.title)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+              ` : `
               <a
                 class="video-thumbnail"
                 href="${escapeHtml(video.url)}"
@@ -182,6 +185,7 @@ function videoGallery(project) {
                   ▶
                 </span>
               </a>
+              `}
 
               <div class="video-card-body">
                 <h3>${escapeHtml(video.title)}</h3>
@@ -243,6 +247,7 @@ export function ProjectDetail(project) {
 
         <h3>팀 구성</h3>
         <p>${escapeHtml(project.team)}</p>
+        ${project.repository ? `<a class="btn secondary project-repository" href="${escapeHtml(project.repository)}" target="_blank" rel="noopener noreferrer">GitHub 저장소 보기 ↗</a>` : ''}
       </div>
 
       ${architectureGallery(project)}
