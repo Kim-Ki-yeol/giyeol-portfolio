@@ -14,8 +14,8 @@ export function projectCard(project) {
         <h3>${project.title}</h3>
         <p>${project.subtitle}</p>
         <div class="card-bottom">
-          <span>${project.period}</span>
-          <b>상세 보기 ↗</b>
+          <span>${project.period}<small>${project.team}</small></span>
+          <b>상세 보기</b>
         </div>
       </div>
     </a>
@@ -24,11 +24,11 @@ export function projectCard(project) {
 
 export function projectSections(items) {
   const groups = [
-    ['Main Projects', items.filter(item => item.category !== 'mini')],
-    ['Mini Projects', items.filter(item => item.category === 'mini')]
+    ['메인 프로젝트', items.filter(item => item.category !== 'mini')],
+    ['개인 프로젝트', items.filter(item => item.category === 'mini')]
   ];
   return groups.filter(([, list]) => list.length).map(([title, list]) => `
-    <section class="project-group">
+    <section class="project-group ${title === '개인 프로젝트' ? 'project-group-personal' : ''}">
       <h2>${title} <span>${list.length}개</span></h2>
       <div class="projects-grid">${list.map(projectCard).join('')}</div>
     </section>
@@ -37,7 +37,7 @@ export function projectSections(items) {
 
 export function Projects() {
   return `
-    ${heading('Projects', '직접 구현하고 해결한<br>프로젝트들입니다.', '카드를 누르면 아키텍처와 트러블슈팅 전체 내용을 볼 수 있습니다.')}
+    ${heading('Projects', '프로젝트', '프로젝트를 선택하면 아키텍처와 트러블슈팅 전체 내용을 볼 수 있습니다.')}
     <div class="filterbar">
       <button class="filter active" data-filter="all">전체</button>
       <button class="filter" data-filter="cloud">클라우드 / 인프라</button>

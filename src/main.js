@@ -31,6 +31,15 @@ function render() {
     const nav = document.getElementById('site-nav');
     const expanded = nav.classList.toggle('show');
     menuButton.setAttribute('aria-expanded', String(expanded));
+    menuButton.setAttribute('aria-label', expanded ? '메뉴 닫기' : '메뉴 열기');
+  });
+
+  document.getElementById('site-nav').addEventListener('click', (event) => {
+    if (event.target.closest('a')) {
+      document.getElementById('site-nav').classList.remove('show');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.setAttribute('aria-label', '메뉴 열기');
+    }
   });
 
   document.querySelectorAll('.filter').forEach((button) => {
@@ -53,3 +62,14 @@ function render() {
 
 window.addEventListener('hashchange', render);
 render();
+
+window.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape') return;
+  const menuButton = document.getElementById('menu');
+  const nav = document.getElementById('site-nav');
+  if (!menuButton || !nav?.classList.contains('show')) return;
+  nav.classList.remove('show');
+  menuButton.setAttribute('aria-expanded', 'false');
+  menuButton.setAttribute('aria-label', '메뉴 열기');
+  menuButton.focus();
+});

@@ -12,13 +12,10 @@ function escapeHtml(value) {
 }
 
 // 트러블슈팅 카드
-function issueCard(issue, index) {
+function issueCard(issue) {
   return `
     <article class="card troubleshooting-card">
       <div class="trouble-heading">
-        <span class="trouble-index">
-          TROUBLESHOOTING ${String(index + 1).padStart(2, '0')}
-        </span>
         <h3>${escapeHtml(issue.title)}</h3>
       </div>
 
@@ -72,14 +69,13 @@ function architectureGallery(project) {
   if (!images.length) return '';
 
   return `
-    <div class="architecture-gallery">
-      ${images.map((image, index) => `
-        <div class="card arch">
+    <div class="architecture-gallery ${images.length > 1 ? 'architecture-gallery-multiple' : ''}">
+      ${images.map((image) => `
+        <div class="arch">
           <div class="arch-head">
             <div>
               <b>
-                ${String(index + 1).padStart(2, '0')}
-                · ${escapeHtml(image.title || '시스템 아키텍처')}
+                ${escapeHtml(image.title || '시스템 아키텍처')}
               </b>
 
               ${image.description ? `
@@ -150,7 +146,6 @@ function videoGallery(project) {
 
   return `
     <section class="detail-section video-section">
-      <span class="eyebrow">DEMO VIDEOS</span>
       <h2>프로젝트 시연 영상</h2>
 
       <p class="section-intro">
@@ -211,11 +206,16 @@ function videoGallery(project) {
 export function ProjectDetail(project) {
   // 프로젝트 ID에 맞는 트러블슈팅 가져오기
   const issues = troubleshooting[project.id] || [];
+  const hasMultipleArchitectures = (project.images?.length || 0) > 1;
+  const repositoryLinks = [...(project.links || [])];
+  if (project.repository && !repositoryLinks.some(([, url]) => url === project.repository)) {
+    repositoryLinks.push(['GitHub Repository', project.repository]);
+  }
 
   return `
-    <div class="detail-back">
+    <nav class="detail-back" aria-label="프로젝트 탐색">
       ${link('/projects', '프로젝트 목록으로 돌아가기')}
-    </div>
+    </nav>
 
     <header class="detail-top">
       <div>
@@ -229,15 +229,15 @@ export function ProjectDetail(project) {
         <p>${escapeHtml(project.subtitle)}</p>
       </div>
 
-      <span class="period">
-        ${escapeHtml(project.period)}
-      </span>
+      <dl class="detail-meta">
+        <div><dt>기간</dt><dd>${escapeHtml(project.period)}</dd></div>
+        <div><dt>팀 구성</dt><dd>${escapeHtml(project.team)}</dd></div>
+      </dl>
     </header>
 
     <!-- 프로젝트 개요 -->
-    <section class="detail-summary">
-      <div class="card summary-text">
-        <span class="eyebrow">PROJECT OVERVIEW</span>
+    <section class="detail-summary ${hasMultipleArchitectures ? 'detail-summary-with-gallery' : ''}">
+      <div class="summary-text">
         <h2>프로젝트 개요</h2>
 
         <p>${escapeHtml(project.intro)}</p>
@@ -245,22 +245,34 @@ export function ProjectDetail(project) {
         <h3>담당 역할</h3>
         <p>${escapeHtml(project.role)}</p>
 
-        <h3>팀 구성</h3>
-        <p>${escapeHtml(project.team)}</p>
-        ${project.repository ? `<a class="btn secondary project-repository" href="${escapeHtml(project.repository)}" target="_blank" rel="noopener noreferrer">GitHub 저장소 보기 ↗</a>` : ''}
+        ${repositoryLinks.length ? `
+          <nav class="project-links" aria-label="프로젝트 관련 링크">
+            ${repositoryLinks.map(([label, url]) => `
+              <a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">
+                ${escapeHtml(label)} <span aria-hidden="true">↗</span>
+              </a>
+            `).join('')}
+          </nav>
+        ` : ''}
       </div>
 
-      ${architectureGallery(project)}
+      ${hasMultipleArchitectures ? '' : architectureGallery(project)}
     </section>
+
+    ${hasMultipleArchitectures ? `
+      <section class="detail-architecture" aria-labelledby="architecture-title">
+        <h2 id="architecture-title">시스템 아키텍처</h2>
+        ${architectureGallery(project)}
+      </section>
+    ` : ''}
 
     <!-- 주요 구현 내용 -->
     <section class="detail-section">
-      <span class="eyebrow">IMPLEMENTATION</span>
       <h2>주요 구현 내용</h2>
 
       <div class="task-list">
         ${(project.tasks || []).map((task, index) => `
-          <div class="card task">
+          <div class="task">
             <b>${String(index + 1).padStart(2, '0')}</b>
             <span>${escapeHtml(task)}</span>
           </div>
@@ -271,7 +283,6 @@ export function ProjectDetail(project) {
     <!-- 프로젝트별 트러블슈팅 -->
     ${issues.length ? `
       <section class="detail-section">
-        <span class="eyebrow">TROUBLESHOOTING</span>
         <h2>트러블슈팅</h2>
 
         <p class="section-intro">
@@ -280,8 +291,8 @@ export function ProjectDetail(project) {
         </p>
 
         <div class="troubleshooting-list">
-          ${issues.map((issue, index) =>
-            issueCard(issue, index)
+          ${issues.map((issue) =>
+            issueCard(issue)
           ).join('')}
         </div>
       </section>
@@ -289,10 +300,9 @@ export function ProjectDetail(project) {
 
     <!-- 프로젝트 성과 -->
     <section class="detail-section">
-      <span class="eyebrow">RESULTS</span>
       <h2>프로젝트 성과</h2>
 
-      <div class="card result-card">
+      <div class="result-card">
         ${(project.results || []).map((result) => `
           <p>
             <span class="check">✓</span>
