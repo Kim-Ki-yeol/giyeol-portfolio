@@ -39,8 +39,8 @@ export function Contact() {
 
     ${heading(
       'Contact',
-      '함께 성장할 기회를<br>기다리고 있습니다.',
-      '새로운 도전과 좋은 기회에 항상 열려 있습니다.'
+      '새로운 환경에서 배우고<br>함께 성장하고 싶습니다.',
+      '클라우드 인프라, DevOps 및 AI 서비스 개발 분야의 다양한 기회에 열려 있습니다.'
     )}
 
     <div class="contact-grid">

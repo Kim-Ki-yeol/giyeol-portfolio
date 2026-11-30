@@ -3,7 +3,7 @@ import { skills } from '../data/profile.js';
 
 export function Skills() {
   return `
-    ${heading('Tech Stack', '기술을 연결해<br>운영 가능한 시스템을 만듭니다.', '실제 프로젝트에서 사용한 기술을 분야별로 정리했습니다.')}
+    ${heading('Tech Stack', '기술을 연결해<br>문제를 해결합니다.', '교육과 프로젝트를 통해 학습하고 활용한 기술을 분야별로 정리했습니다.')}
     <div class="skills-grid">
       ${skills.map(({ group, items }) => `
         <div class="card skill-card">
@@ -13,8 +13,8 @@ export function Skills() {
       `).join('')}
     </div>
     <div class="card note-card">
-      <h3>기술보다 중요한 건 문제 해결 과정</h3>
-      <p>EKS 재생성, Terraform State 관리, Cross-Region RDS 설정, Private Subnet 배포 등 실제 문제를 분석하고 해결한 과정을 프로젝트 상세 페이지에 기록했습니다.</p>
+      <h3>기술을 활용한 문제 해결과 개선</h3>
+      <p>클라우드 인프라 구축, 재해 복구 자동화, AI 서비스 개발 과정에서 발생한 문제를 분석하고 해결한 경험을 프로젝트 상세 페이지에 정리했습니다.</p>
       ${link('/projects', '프로젝트에서 확인하기 ↗', 'text-link')}
     </div>
   `;

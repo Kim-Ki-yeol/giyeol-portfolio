@@ -1,5 +1,5 @@
 import { asset, heading } from '../components/layout.js';
-import { education, awards } from '../data/profile.js';
+import { education, awards, certifications } from '../data/profile.js';
 
 export function Experience() {
   return `
@@ -39,9 +39,22 @@ export function Experience() {
           </div>
         </section>
         <section class="card timeline-card">
+          <span class="eyebrow">CERTIFICATIONS</span>
+          <h2>자격증 및 인증</h2>
+          <div class="timeline">
+            ${certifications.map(({ date, title, detail }) => `
+              <div class="timeline-item">
+                <small>${date}</small>
+                <h3>${title}</h3>
+                <p>${detail}</p>
+              </div>
+            `).join('')}
+          </div>
+        </section>
+        <section class="card timeline-card">
           <span class="eyebrow">FOCUS</span>
           <h2>관심 분야</h2>
-          <p>Cloud Infrastructure · DevOps · IaC · CI/CD · Disaster Recovery · Observability</p>
+          <p>Cloud Infrastructure · DevOps · IaC · CI/CD · Disaster Recovery · AI Agent · AI Service Development</p>
         </section>
       </div>
     </div>

@@ -40,8 +40,8 @@ export function layout(content, activePath) {
       </header>
       <main class="wrap main">${content}</main>
       <footer class="footer wrap">
-        <span>© 2026 Giyeol · Cloud / DevOps Portfolio</span>
-        <span>Infrastructure · Automation · Reliability</span>
+        <span>© 2026 Giyeol · Cloud / DevOps / AI Portfolio</span>
+        <span>Infrastructure · Automation · AI</span>
       </footer>
     </div>
   `;

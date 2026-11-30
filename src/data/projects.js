@@ -25,8 +25,8 @@ export const projects = [
     tasks:[
       'Terraform으로 VPC, EKS, ALB, RDS 인프라 구성',
       'GitHub Actions 운영 및 DR Workflow 구현',
-      'Terraform Output 기반 Cluster Name, IAM Role, ALB DNS 자동 조회',
-      'Cloudflare DNS Failover 및 복구 검증 자동화'
+      'Terraform Output 기반 Cluster Name, IAM Role, ALB DNS, RDS Endpoint 자동 조회',
+      'Cloudflare DNS Failover 및 DR Recovery Validation Workflow 구현'
     ],
     issues:[
       [
@@ -53,7 +53,7 @@ export const projects = [
     results:[
       '서울·도쿄 AWS 멀티 리전 인프라를 Terraform으로 구성',
       'Terraform Output 기반 리소스 정보 자동 조회로 운영 Workflow의 수동 설정 및 하드코딩 의존성 감소',
-      '사전 점검 → Failover → 복구 검증 → Failback Workflow 연결'
+      '사전 점검 → Failover → 복구 검증 → Failback Workflow 연결 및 RTO 측정 자동화'
     ],
     links:[
       [
@@ -197,8 +197,13 @@ export const projects = [
     team:'팀 프로젝트',
     role:'DUR API 연동 및 프론트엔드 개발',
     tags:[
-      'Java',
-      'Spring Boot',
+      'JavaScript',
+      'TypeScript',
+      'Node.js',
+      'Express',
+      'Python',
+      'OpenCV',
+      'Docker',
       'MySQL',
       'React Native',
       'DUR API'
@@ -208,7 +213,7 @@ export const projects = [
     tasks:[
       'DUR API 기반 의약품 정보 조회',
       '프론트엔드 화면 및 사용자 복약 정보 조회 기능 구현',
-      'Spring Boot REST API 연동',
+      'REST API 연동',
       'MySQL 데이터 저장·조회 기능 통합'
     ],
     issues:[],
@@ -233,25 +238,27 @@ export const projects = [
     "subtitle": "AI 기반 GitHub 이슈 관리 및 분석 플랫폼",
     "period": "2026.11",
     "team": "개인 프로젝트",
-    "role": "서비스 설계, 프론트엔드·백엔드 개발, 외부 API 연동 및 배포",
+    "role": "서비스 기획, 시스템 아키텍처 설계, 프론트엔드 및 백엔드 개발, AI 기능 구현",
     "tags": [
       "Python",
       "Flask",
       "LangChain",
-      "OpenAI",
-      "GitHub API",
+      "OpenAI API",
+      "GitHub REST API",
+      "HTML",
+      "CSS",
       "JavaScript",
       "Pydantic",
       "SQLite",
       "Neon PostgreSQL",
-      "Discord",
+      "Discord Webhook",
       "Vercel"
     ],
     "image": "issueflow-architecture.png",
     "intro": "GitHub 이슈의 반복적인 분류와 관리 작업을 개선하기 위해 개발한 서비스입니다. AI 분석과 GitHub 변경을 분리하고 사용자가 승인한 라벨과 댓글만 반영하도록 설계했습니다. Vercel과 Neon PostgreSQL을 활용한 배포 경험이 있으며, 현재 공개 배포는 종료하고 로컬 SQLite 환경에서 시연합니다.",
     "tasks": [
       "GitHub App OAuth 인증 및 설치·저장소 접근 권한 확인",
-      "저장소 생성 및 이슈 등록·수정·닫기·재열기, 댓글 관리",
+      "저장소 생성 및 이슈 생성, 수정, 닫기, 다시 열기, 댓글 관리",
       "검색·필터·정렬, 담당자·우선순위 관리, 칸반 및 일괄 작업",
       "LangChain과 Pydantic을 활용한 GPT 구조화 분석: 유형, 우선순위, 요약, 추정 원인 및 해결 방향",
       "사용자 승인 기반 라벨 및 AI 댓글 반영, 성공·부분 성공·실패 이력 관리",
@@ -262,7 +269,7 @@ export const projects = [
     "results": [
       "실제 GitHub 계정에서 저장소 생성, 이슈 등록, AI 분석 및 승인 반영 검증",
       "실제 GitHub 라벨·댓글 반영과 Discord 알림 수신 확인",
-      "발표 자료 기준 Python unittest 45건 통과 (Mock 및 단위 테스트)",
+      "Python unittest 및 Mock을 활용한 테스트 45건 통과",
       "Vercel·Neon PostgreSQL 배포 환경 구성 및 로컬 SQLite 시연 환경 검증"
     ],
     "videos": [
