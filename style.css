@@ -232,7 +232,9 @@ p {
 }
 
 .main-home {
-  padding-top: 12px;
+  display: flex;
+  align-items: center;
+  padding-block: 24px;
 }
 
 .footer {
@@ -365,6 +367,7 @@ p {
 /* Home */
 
 .home-page {
+  width: 100%;
   display: grid;
   gap: 52px;
 }
@@ -375,7 +378,7 @@ p {
   grid-template-columns: minmax(240px, .75fr) minmax(0, 1.25fr);
   gap: clamp(30px, 5vw, 68px);
   align-items: center;
-  min-height: 440px;
+  min-height: 500px;
   margin-top: 8px;
   padding: clamp(26px, 4.5vw, 58px);
   overflow: hidden;
@@ -2260,7 +2263,7 @@ p {
   }
 
   .main-home {
-    padding-top: 10px;
+    padding-block: 20px;
   }
 
   .page-heading {
@@ -2311,7 +2314,8 @@ p {
     grid-template-columns: minmax(88px, .38fr) minmax(0, 1fr);
     gap: 17px;
     align-items: start;
-    min-height: 0;
+    align-content: center;
+    min-height: 440px;
     padding: 18px;
     border-radius: 24px;
   }
@@ -3122,5 +3126,477 @@ p {
     animation-duration: .01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: .01ms !important;
+  }
+}
+
+/* Focused finishing refinements */
+:root {
+  --radius-card: 18px;
+  --shadow-card: 0 10px 24px rgb(69 59 50 / 5%);
+}
+
+.navlinks {
+  border-radius: 16px;
+}
+
+.navlinks a,
+.github-icon,
+.menu {
+  border-radius: 11px;
+}
+
+.footer {
+  border-radius: 17px 17px 0 0;
+}
+
+.footer-top,
+.button {
+  border-radius: 13px;
+}
+
+.button:hover {
+  box-shadow: 0 4px 12px rgb(69 59 50 / 10%);
+}
+
+.home-hero {
+  border-radius: 24px;
+}
+
+.home-hero::before,
+.home-hero::after {
+  display: none;
+}
+
+.home-portrait-card {
+  padding-bottom: 12px;
+  border-radius: 16px;
+  box-shadow: 0 10px 22px rgb(69 59 50 / 9%);
+}
+
+.home-portrait-card:hover {
+  transform: rotate(0deg) translateY(-2px);
+}
+
+.home-portrait-frame,
+.home-portrait-frame img {
+  border-radius: 10px;
+}
+
+.home-field {
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.home-position {
+  font-size: 16px;
+}
+
+.home-intro {
+  font-size: 17px;
+}
+
+.about-profile {
+  width: fit-content;
+  max-width: 100%;
+  grid-template-columns: 150px max-content;
+  border-radius: 18px;
+  box-shadow: 0 6px 16px rgb(69 59 50 / 5%);
+}
+
+.about-photo-wrap {
+  padding-bottom: 20px;
+  border-radius: 12px;
+}
+
+.profile-photo,
+.about-photo-wrap img {
+  border-radius: 8px;
+}
+
+.about-profile-details > p,
+.profile-lines a,
+.inline-tags span,
+.skill-chips span,
+.filter,
+.project-body .inline-tags span,
+.case-tags span,
+.project-links a,
+.card-bottom b {
+  border-radius: 9px;
+}
+
+.profile-lines a {
+  font-size: 14px;
+}
+
+.about-lead-card,
+.note-card,
+.skill-card,
+.capability-row,
+.case-overview-copy,
+.case-role,
+.timeline-card,
+.interest-card,
+.contact-card {
+  border-radius: 17px;
+}
+
+.about-prose p {
+  border-radius: 14px;
+  font-size: 16px;
+}
+
+.capability-row p {
+  font-size: 14px;
+}
+
+.skill-chips span {
+  font-size: 13px;
+}
+
+.note-card p {
+  font-size: 14px;
+}
+
+.filter {
+  font-size: 13px;
+}
+
+.project-card {
+  border-radius: 15px;
+  box-shadow: 0 6px 16px rgb(69 59 50 / 4%);
+}
+
+.project-card:hover {
+  box-shadow: 0 10px 22px rgb(69 59 50 / 8%);
+}
+
+.project-thumb img {
+  border-radius: 8px;
+}
+
+.project-card-sticker {
+  border-radius: 8px;
+  font-size: 11px;
+}
+
+.project-body .inline-tags span {
+  font-size: 11px;
+}
+
+.project-body > p {
+  font-size: 14px;
+}
+
+.card-bottom strong {
+  font-size: 13px;
+}
+
+.card-bottom small,
+.card-bottom b {
+  font-size: 12px;
+}
+
+.project-group-personal {
+  border-radius: 18px;
+}
+
+.project-group h2 span {
+  border-radius: 8px;
+}
+
+.detail-back a,
+.case-meta div,
+.architecture-image-link,
+.implementation-list li,
+.result-list li,
+.troubleshooting-item,
+.video-card,
+.award-item {
+  border-radius: 14px;
+}
+
+.case-header {
+  border-radius: 18px;
+}
+
+.case-meta dt {
+  font-size: 12px;
+}
+
+.case-tags span {
+  font-size: 12px;
+}
+
+.case-artifacts {
+  border-radius: 18px;
+  box-shadow: 0 6px 16px rgb(69 59 50 / 4%);
+}
+
+.architecture-gallery-multiple {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.architecture-figure {
+  border-radius: 14px;
+}
+
+.architecture-figure figcaption a,
+.project-links a {
+  font-size: 13px;
+}
+
+.arch-description,
+.case-overview-copy > p,
+.case-role > p,
+.section-intro,
+.implementation-list li,
+.result-list li,
+.troubleshooting-flow dd,
+.lesson,
+.award-item p,
+.timeline-item p {
+  font-size: 14px;
+}
+
+.case-overview-copy,
+.case-role {
+  padding: 21px;
+}
+
+.troubleshooting-flow div {
+  border-radius: 11px;
+}
+
+.troubleshooting-flow dt {
+  font-size: 13px;
+}
+
+.code-sample {
+  border-radius: 9px;
+  font-size: 12px;
+}
+
+.video-card {
+  box-shadow: 0 5px 14px rgb(69 59 50 / 4%);
+}
+
+.timeline-card {
+  box-shadow: 0 5px 14px rgb(69 59 50 / 4%);
+}
+
+.timeline-item {
+  border-radius: 12px;
+}
+
+.timeline-item small,
+.award-item small {
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.timeline-item h3,
+.award-item h3 {
+  font-size: 15px;
+}
+
+.award-image-link {
+  border-radius: 9px;
+}
+
+.award-item img {
+  border-radius: 6px;
+}
+
+.contact-item {
+  border-radius: 13px;
+}
+
+.contact-item small {
+  font-size: 12px;
+}
+
+.contact-item b {
+  font-size: 16px;
+}
+
+@media (max-width: 640px) {
+  .footer {
+    border-radius: 14px 14px 0 0;
+  }
+
+  .footer-copy {
+    font-size: 11px;
+  }
+
+  .footer-top,
+  .button {
+    border-radius: 11px;
+  }
+
+  .home-hero {
+    border-radius: 19px;
+  }
+
+  .home-portrait-card {
+    padding-bottom: 7px;
+    border-radius: 12px;
+  }
+
+  .home-portrait-frame,
+  .home-portrait-frame img {
+    border-radius: 8px;
+  }
+
+  .home-field {
+    font-size: 11px;
+  }
+
+  .home-position {
+    font-size: 13px;
+  }
+
+  .home-intro {
+    font-size: 14px;
+  }
+
+  .about-profile {
+    width: 100%;
+    grid-template-columns: 105px minmax(0, 1fr);
+    border-radius: 15px;
+  }
+
+  .about-prose p {
+    border-radius: 12px;
+    font-size: 14px;
+  }
+
+  .capability-row p,
+  .note-card p,
+  .project-body > p,
+  .arch-description,
+  .case-overview-copy > p,
+  .case-role > p,
+  .section-intro,
+  .implementation-list li,
+  .result-list li,
+  .troubleshooting-flow dd,
+  .lesson,
+  .timeline-item p,
+  .award-item p {
+    font-size: 13px;
+  }
+
+  .skill-card,
+  .capability-row,
+  .note-card,
+  .timeline-card,
+  .interest-card,
+  .case-artifacts {
+    border-radius: 14px;
+  }
+
+  .skill-chips span,
+  .project-body .inline-tags span,
+  .case-tags span {
+    font-size: 11px;
+  }
+
+  .filter {
+    border-radius: 8px;
+    font-size: 12px;
+  }
+
+  .project-card,
+  .troubleshooting-item,
+  .video-card {
+    border-radius: 13px;
+  }
+
+  .project-card-sticker,
+  .project-links a {
+    border-radius: 7px;
+  }
+
+  .project-body h3 {
+    font-size: 17px;
+  }
+
+  .card-bottom strong {
+    font-size: 12px;
+  }
+
+  .card-bottom small,
+  .card-bottom b {
+    font-size: 11px;
+  }
+
+  .case-header {
+    border-radius: 15px;
+  }
+
+  .case-heading > p {
+    font-size: 15px;
+  }
+
+  .case-meta dt {
+    font-size: 11px;
+  }
+
+  .architecture-figure {
+    border-radius: 12px;
+  }
+
+  .architecture-figure figcaption a {
+    font-size: 11px;
+  }
+
+  .case-overview-copy,
+  .case-role {
+    padding: 17px;
+    border-radius: 13px;
+  }
+
+  .project-links a {
+    font-size: 11px;
+  }
+
+  .troubleshooting-item h3 {
+    font-size: 16px;
+  }
+
+  .troubleshooting-flow dt {
+    font-size: 12px;
+  }
+
+  .timeline-card,
+  .interest-card {
+    border-radius: 15px;
+  }
+
+  .timeline-item small,
+  .award-item small {
+    font-size: 11px;
+  }
+
+  .timeline-item h3,
+  .award-item h3 {
+    font-size: 14px;
+  }
+
+  .contact-card {
+    border-radius: 18px;
+  }
+
+  .contact-item {
+    border-radius: 11px;
+  }
+
+  .contact-item small {
+    font-size: 12px;
+  }
+
+  .contact-item b {
+    font-size: 14px;
   }
 }
