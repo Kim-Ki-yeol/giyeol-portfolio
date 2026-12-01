@@ -324,7 +324,6 @@ p {
 
 .button:hover {
   transform: translateY(-3px);
-  box-shadow: 0 8px 18px rgb(69 59 50 / 15%);
 }
 
 .button-primary {
@@ -419,7 +418,6 @@ p {
   border: 1px solid rgb(69 59 50 / 12%);
   border-radius: 22px;
   background: var(--paper);
-  box-shadow: 0 18px 38px rgb(69 59 50 / 14%);
   transition: transform .35s cubic-bezier(.2,.8,.2,1);
 }
 
@@ -805,10 +803,8 @@ p {
 
 .about-profile {
   display: grid;
-  grid-template-columns: 170px minmax(0, 1fr);
   gap: 28px;
   align-items: center;
-  width: min(100%, 870px);
   padding: 22px;
   border: 1px solid var(--line);
   border-radius: 26px;
@@ -1209,13 +1205,11 @@ p {
   border: 1px solid var(--line);
   border-radius: 21px;
   background: var(--paper);
-  box-shadow: 0 10px 24px rgb(69 59 50 / 6%);
   transition: transform .2s cubic-bezier(.2,.8,.2,1), box-shadow .2s ease;
 }
 
 .project-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 18px 32px rgb(69 59 50 / 12%);
 }
 
 .project-thumb {
@@ -1511,10 +1505,6 @@ p {
   gap: 18px;
 }
 
-.architecture-gallery-multiple {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
 .architecture-figure {
   min-width: 0;
   margin: 0;
@@ -1793,7 +1783,6 @@ p {
   border: 1px solid var(--line);
   border-radius: 20px;
   background: var(--paper);
-  box-shadow: 0 8px 20px rgb(69 59 50 / 5%);
 }
 
 .video-thumbnail {
@@ -1881,7 +1870,6 @@ p {
   border: 1px solid var(--line);
   border-radius: 24px;
   background: var(--paper);
-  box-shadow: 0 8px 20px rgb(69 59 50 / 5%);
 }
 
 .timeline-card h2,
@@ -2130,23 +2118,18 @@ p {
   .wrap {
     width: min(var(--content), calc(100% - 56px));
   }
-
   .nav {
     gap: 16px;
   }
-
   .navlinks a {
     padding-inline: 11px;
   }
-
   .projects-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
   .project-group-personal .project-card {
     width: min(100%, 360px);
   }
-
   .capability-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -2158,38 +2141,30 @@ p {
     gap: 28px;
     padding: 30px;
   }
-
   .home-field {
     margin-bottom: 4px;
   }
-
   .home-heading-row h1 {
     font-size: clamp(34px, 5.2vw, 44px);
   }
-
   .about-story {
     grid-template-columns: 1fr;
   }
-
   .about-lead-card {
     min-height: 0;
     gap: 24px;
   }
-
   .experience-grid {
     grid-template-columns: 1fr;
   }
-
   .exp-right {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 0 14px;
     align-items: start;
   }
-
   .award-section {
     grid-column: 1 / -1;
   }
-
   .contact-card {
     grid-template-columns: 1fr;
     gap: 28px;
@@ -2200,21 +2175,17 @@ p {
   html {
     scroll-padding-top: 72px;
   }
-
   .wrap {
     width: calc(100% - 32px);
   }
-
   .nav {
     position: relative;
     min-height: 70px;
     gap: 12px;
   }
-
   .logo {
     font-size: 23px;
   }
-
   .navlinks {
     position: absolute;
     top: calc(100% + 8px);
@@ -2230,86 +2201,69 @@ p {
     background: var(--paper);
     box-shadow: 0 14px 28px rgb(69 59 50 / 12%);
   }
-
   .navlinks.show {
     display: flex;
   }
-
   .navlinks a {
     min-height: 43px;
     padding-inline: 14px;
     border-radius: 13px;
   }
-
   .nav-actions {
     gap: 7px;
     margin-left: auto;
   }
-
   .github-icon {
     min-height: 40px;
     padding-inline: 13px;
     font-size: 12px;
   }
-
   .menu {
     display: flex;
     width: 40px;
     height: 40px;
   }
-
   .main {
     padding-block: 20px 48px;
   }
-
   .main-home {
     padding-block: 20px;
   }
-
   .page-heading {
     gap: 7px;
     margin: 14px 0 23px;
   }
-
   .page-heading h1 {
     font-size: clamp(33px, 9vw, 42px);
   }
-
   .page-heading p {
     font-size: 14px;
     line-height: 1.7;
   }
-
   .footer {
     min-height: 72px;
     gap: 12px;
     padding: 15px 17px;
     border-radius: 19px 19px 0 0;
   }
-
   .footer-logo {
     font-size: 19px;
   }
-
   .footer-copy {
     font-size: 10px;
   }
-
   .footer-top {
     padding: 8px 10px;
     font-size: 10px;
   }
-
   .button {
     min-height: 44px;
     padding-inline: 15px;
     font-size: 12px;
   }
-
   .home-page {
     gap: 36px;
   }
-
   .home-hero {
     grid-template-columns: minmax(88px, .38fr) minmax(0, 1fr);
     gap: 17px;
@@ -2319,344 +2273,280 @@ p {
     padding: 18px;
     border-radius: 24px;
   }
-
   .home-hero::before {
     top: -95px;
     right: -130px;
     width: 250px;
     height: 250px;
   }
-
   .home-hero::after {
     right: -70px;
     bottom: -160px;
     width: 240px;
     height: 240px;
   }
-
   .home-portrait-card {
     width: 100%;
     padding: 6px 6px 8px;
     border-radius: 14px;
     transform: rotate(-1.5deg);
   }
-
   .home-portrait-frame {
     aspect-ratio: 3 / 4;
     border-radius: 9px;
   }
-
   .home-portrait-caption {
     display: grid;
     gap: 2px;
     padding: 8px 2px 0;
   }
-
   .home-portrait-caption strong {
     font-size: 12px;
   }
-
   .home-portrait-caption span {
     font-size: 8px;
     line-height: 1.4;
   }
-
   .portrait-spark {
     top: 12px;
     right: -12px;
     width: 27px;
     height: 27px;
   }
-
   .portrait-spark::before {
     width: 11px;
   }
-
   .portrait-spark::after {
     height: 11px;
   }
-
   .home-hero-copy {
     padding-top: 3px;
   }
-
   .home-heading-row {
     display: grid;
     gap: 7px;
   }
-
   .home-field {
     min-height: 25px;
     margin: 0 0 4px;
     padding: 5px 8px;
     font-size: 9px;
   }
-
   .home-heading-row h1 {
     margin: 0;
     font-size: clamp(28px, 8vw, 35px);
     line-height: 1.23;
   }
-
   .home-heading-row h1 span::after {
     bottom: 2px;
     height: .27em;
   }
-
   .home-intro {
     margin-bottom: 14px;
     font-size: 12px;
     line-height: 1.68;
   }
-
   .home-position {
     margin-bottom: 7px;
     font-size: 11px;
     line-height: 1.55;
   }
-
   .home-hero-actions {
     gap: 7px;
   }
-
   .home-hero-actions .button {
     min-height: 38px;
     padding-inline: 11px;
     font-size: 10px;
   }
-
   .hero-orbit-one {
     top: 12px;
     right: 13px;
     width: 12px;
     height: 12px;
   }
-
   .hero-orbit-two {
     right: 16px;
     bottom: 12px;
     width: 7px;
     height: 7px;
   }
-
   .home-section-heading {
     align-items: flex-start;
     flex-direction: column;
     gap: 11px;
   }
-
   .home-section-heading h2 {
     font-size: 27px;
   }
-
   .home-project-grid {
     grid-template-columns: 1fr;
     gap: 13px;
   }
-
   .home-project-card {
     display: grid;
     grid-template-columns: minmax(100px, .82fr) minmax(0, 1fr);
     align-items: stretch;
     border-radius: 18px;
   }
-
   .home-project-art {
     min-height: 100%;
     aspect-ratio: auto;
     padding: 8px;
   }
-
   .home-project-art img {
     border-radius: 9px;
   }
-
   .home-project-sticker {
     top: 7px;
     left: 7px;
     padding: 4px 6px;
     font-size: 8px;
   }
-
   .home-project-copy {
     padding: 12px 11px;
   }
-
   .home-project-period {
     margin-bottom: 5px;
     font-size: 9px;
   }
-
   .home-project-copy h3 {
     font-size: 13px;
   }
-
   .home-project-copy p {
     margin-bottom: 9px;
     font-size: 10px;
     line-height: 1.45;
   }
-
   .home-project-more {
     font-size: 10px;
   }
-
   .home-about-teaser {
     gap: 12px;
     padding: 17px;
     border-radius: 20px;
   }
-
   .teaser-mark {
     width: 42px;
     height: 42px;
     border-radius: 14px;
     font-size: 19px;
   }
-
   .home-about-teaser p {
     font-size: 12px;
   }
-
   .teaser-link {
     max-width: 92px;
     font-size: 10px;
     line-height: 1.4;
   }
-
   .about-page {
     gap: 18px;
   }
-
   .about-profile {
     grid-template-columns: 105px minmax(0, 1fr);
     gap: 17px;
     padding: 14px;
     border-radius: 20px;
   }
-
   .about-photo-wrap {
     padding: 5px 5px 18px;
     border-radius: 12px;
   }
-
   .profile-photo {
     width: 92px;
     border-radius: 7px;
   }
-
   .about-photo-caption {
     right: 8px;
     bottom: 3px;
     font-size: 8px;
   }
-
   .about-profile-details h2 {
     font-size: 22px;
   }
-
   .about-profile-details > p {
     padding: 6px 8px;
     font-size: 9px;
   }
-
   .profile-lines {
     display: grid;
     gap: 6px;
     margin-top: 11px;
   }
-
   .profile-lines a {
     padding: 7px 8px;
     font-size: 9px;
   }
-
   .about-story {
     gap: 12px;
   }
-
   .about-lead-card {
     gap: 18px;
     min-height: 190px;
     padding: 19px;
     border-radius: 20px;
   }
-
   .about-lead {
     font-size: 23px;
   }
-
   .inline-tags {
     gap: 5px;
   }
-
   .inline-tags span {
     min-height: 25px;
     padding: 4px 7px;
     font-size: 9px;
   }
-
   .about-prose {
     gap: 9px;
   }
-
   .about-prose p {
     padding: 15px;
     border-radius: 16px;
     font-size: 12px;
     line-height: 1.75;
   }
-
   .capabilities-heading h2 {
     font-size: 24px;
   }
-
   .capability-list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 9px;
   }
-
   .capability-row {
     min-height: 150px;
     gap: 14px;
     padding: 14px;
     border-radius: 17px;
   }
-
   .capability-row h3 {
     font-size: 14px;
   }
-
   .capability-row p {
     font-size: 11px;
   }
-
   .skills-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 9px;
   }
-
   .skill-card {
     min-height: 160px;
     gap: 15px;
     padding: 15px;
     border-radius: 17px;
   }
-
   .skill-card h2 {
     font-size: 15px;
   }
-
   .skill-chips {
     gap: 5px;
   }
-
   .skill-chips span {
     min-height: 26px;
     padding: 5px 7px;
     font-size: 9px;
   }
-
   .note-card {
     align-items: flex-start;
     flex-direction: column;
@@ -2665,138 +2555,110 @@ p {
     padding: 17px;
     border-radius: 18px;
   }
-
   .note-card h3 {
     font-size: 15px;
   }
-
   .note-card p {
     font-size: 11px;
   }
-
   .projects-page .page-heading {
     margin-bottom: 18px;
   }
-
   .projects-tools {
     align-items: flex-start;
     flex-direction: column;
     gap: 10px;
     margin-bottom: 25px;
   }
-
   .projects-tools > span {
     font-size: 11px;
   }
-
   .filterbar {
     gap: 6px;
   }
-
   .filter {
     min-height: 35px;
     padding: 7px 10px;
     font-size: 10px;
   }
-
   .project-group + .project-group {
     margin-top: 30px;
   }
-
   .project-group h2 {
     margin-bottom: 13px;
     font-size: 22px;
   }
-
   .projects-grid {
     grid-template-columns: 1fr;
     gap: 12px;
   }
-
   .project-card {
     display: flex;
     flex-direction: column;
     border-radius: 18px;
   }
-
   .project-thumb {
     aspect-ratio: 16 / 9;
     padding: 8px;
   }
-
   .project-thumb img {
     border-radius: 9px;
   }
-
   .project-card-sticker {
     top: 7px;
     left: 7px;
     padding: 4px 6px;
     font-size: 8px;
   }
-
   .project-body {
     padding: 15px 15px 16px;
   }
-
   .project-body .inline-tags {
     gap: 3px;
     margin-bottom: 6px;
   }
-
   .project-body .inline-tags span {
     min-height: 22px;
     padding: 4px 7px;
     font-size: 9px;
   }
-
   .project-body h3 {
     margin-bottom: 5px;
     font-size: 16px;
   }
-
   .project-body > p {
     margin-bottom: 11px;
     font-size: 12px;
     line-height: 1.55;
   }
-
   .card-bottom {
     gap: 5px;
     padding-top: 6px;
   }
-
   .card-bottom strong {
     font-size: 11px;
   }
-
   .card-bottom small {
     font-size: 9px;
   }
-
   .card-bottom b {
     font-size: 10px;
   }
-
   .project-group-personal {
     padding: 16px;
     border-radius: 21px;
   }
-
   .project-group-personal .project-card {
     width: 100%;
   }
-
   .detail-back {
     margin-bottom: 13px;
   }
-
   .detail-back a {
     min-height: 34px;
     padding-inline: 11px;
     font-size: 10px;
   }
-
   .case-header {
     align-items: flex-start;
     flex-direction: column;
@@ -2804,146 +2666,118 @@ p {
     padding: 22px;
     border-radius: 22px;
   }
-
   .case-header::after {
     top: -75px;
     right: -65px;
     width: 190px;
     height: 190px;
   }
-
   .case-heading h1 {
     font-size: clamp(29px, 8vw, 40px);
   }
-
   .case-heading > p {
     font-size: 13px;
   }
-
   .case-meta {
     width: 100%;
   }
-
   .case-meta div {
     min-width: 0;
     flex: 1;
     padding: 9px 11px;
     border-radius: 12px;
   }
-
   .case-meta dd {
     font-size: 12px;
   }
-
   .case-tags {
     gap: 5px;
     margin: 11px 0 14px;
   }
-
   .case-tags span {
     min-height: 26px;
     padding: 4px 8px;
     font-size: 9px;
   }
-
   .case-artifacts {
     margin-top: 12px;
     padding: 14px;
     border-radius: 21px;
   }
-
   .case-section-heading {
     align-items: flex-start;
     flex-direction: column;
     gap: 4px;
     margin-bottom: 12px;
   }
-
   .case-section-heading h2 {
     font-size: 22px;
   }
-
   .case-section-heading > p {
     font-size: 10px;
   }
-
   .architecture-gallery,
   .architecture-gallery-multiple {
     grid-template-columns: 1fr;
     gap: 12px;
   }
-
   .architecture-figure {
     border-radius: 15px;
   }
-
   .architecture-figure figcaption {
     align-items: flex-start;
     padding: 10px 11px 8px;
     font-size: 11px;
   }
-
   .architecture-figure figcaption a {
     font-size: 9px;
   }
-
   .arch-description {
     margin-inline: 11px;
     font-size: 10px;
   }
-
   .architecture-image-link {
     margin: 0 7px 7px;
     padding: 5px;
   }
-
   .case-overview {
     grid-template-columns: 1fr;
     gap: 9px;
     margin-top: 13px;
   }
-
   .case-overview-copy,
   .case-role {
     padding: 17px;
     border-radius: 17px;
   }
-
   .case-overview h2 {
     margin-bottom: 7px;
     font-size: 15px;
   }
-
   .case-overview-copy > p,
   .case-role > p {
     font-size: 12px;
     line-height: 1.7;
   }
-
   .project-links {
     gap: 6px;
     margin-top: 10px;
   }
-
   .project-links a {
     min-height: 32px;
     padding-inline: 10px;
     font-size: 9px;
   }
-
   .detail-section {
     margin-top: 31px;
   }
-
   .detail-section > h2 {
     margin-bottom: 11px;
     font-size: 23px;
   }
-
   .section-intro {
     font-size: 12px;
   }
-
   .implementation-list,
   .result-list,
   .troubleshooting-list,
@@ -2951,19 +2785,16 @@ p {
   .video-grid {
     grid-template-columns: 1fr;
   }
-
   .implementation-list,
   .result-list {
     gap: 7px;
   }
-
   .implementation-list li,
   .result-list li {
     padding: 12px 12px 12px 35px;
     border-radius: 14px;
     font-size: 12px;
   }
-
   .implementation-list li::before,
   .result-list li::before {
     top: 17px;
@@ -2971,148 +2802,117 @@ p {
     width: 9px;
     height: 9px;
   }
-
   .troubleshooting-item {
     padding: 15px;
     border-radius: 18px;
   }
-
   .troubleshooting-item h3 {
     margin-bottom: 11px;
     font-size: 15px;
   }
-
   .troubleshooting-flow {
     gap: 6px;
   }
-
   .troubleshooting-flow div {
     padding: 10px;
     border-radius: 12px;
   }
-
   .troubleshooting-flow dt {
     font-size: 10px;
   }
-
   .troubleshooting-flow dd {
     font-size: 11px;
   }
-
   .lesson {
     font-size: 11px;
   }
-
   .video-grid {
     gap: 10px;
   }
-
   .video-card {
     border-radius: 17px;
   }
-
   .video-card-body {
     padding: 12px 14px 14px;
   }
-
   .video-card-body h3 {
     font-size: 14px;
   }
-
   .experience-grid {
     gap: 8px;
   }
-
   .timeline-card,
   .interest-card {
     margin-bottom: 12px;
     padding: 17px;
     border-radius: 19px;
   }
-
   .timeline-card h2,
   .interest-card h2 {
     margin-bottom: 12px;
     font-size: 18px;
   }
-
   .timeline-item {
     grid-template-columns: 1fr;
     gap: 8px;
     padding: 12px;
     border-radius: 14px;
   }
-
   .timeline-item small,
   .award-item small {
     padding: 5px 8px;
     font-size: 9px;
   }
-
   .timeline-item h3 {
     font-size: 12px;
   }
-
   .timeline-item p {
     font-size: 10px;
   }
-
   .exp-right {
     grid-template-columns: 1fr;
   }
-
   .award-item {
     grid-template-columns: 82px minmax(0, 1fr);
     gap: 10px;
     padding: 9px;
     border-radius: 14px;
   }
-
   .award-item h3 {
     margin-top: 6px;
     font-size: 11px;
   }
-
   .award-item p {
     font-size: 9px;
   }
-
   .interest-card p {
     font-size: 12px;
   }
-
   .contact-page {
     min-height: calc(100svh - 220px);
     padding-block: 18px;
   }
-
   .contact-card {
     gap: 22px;
     padding: 23px;
     border-radius: 24px;
   }
-
   .contact-intro .page-heading h1 {
     font-size: 42px;
   }
-
   .contact-intro .page-heading p {
     font-size: 12px;
   }
-
   .contact-note {
     font-size: 12px;
   }
-
   .contact-grid {
     gap: 8px;
   }
-
   .contact-item {
     padding: 14px;
     border-radius: 16px;
   }
-
   .contact-item b {
     font-size: 12px;
   }
@@ -3424,53 +3224,42 @@ p {
   .footer {
     border-radius: 14px 14px 0 0;
   }
-
   .footer-copy {
     font-size: 11px;
   }
-
   .footer-top,
   .button {
     border-radius: 11px;
   }
-
   .home-hero {
     border-radius: 19px;
   }
-
   .home-portrait-card {
     padding-bottom: 7px;
     border-radius: 12px;
   }
-
   .home-portrait-frame,
   .home-portrait-frame img {
     border-radius: 8px;
   }
-
   .home-field {
     font-size: 11px;
   }
-
   .home-position {
     font-size: 13px;
   }
-
   .home-intro {
     font-size: 14px;
   }
-
   .about-profile {
     width: 100%;
     grid-template-columns: 105px minmax(0, 1fr);
     border-radius: 15px;
   }
-
   .about-prose p {
     border-radius: 12px;
     font-size: 14px;
   }
-
   .capability-row p,
   .note-card p,
   .project-body > p,
@@ -3486,7 +3275,6 @@ p {
   .award-item p {
     font-size: 13px;
   }
-
   .skill-card,
   .capability-row,
   .note-card,
@@ -3495,107 +3283,84 @@ p {
   .case-artifacts {
     border-radius: 14px;
   }
-
   .skill-chips span,
   .project-body .inline-tags span,
   .case-tags span {
     font-size: 11px;
   }
-
   .filter {
     border-radius: 8px;
     font-size: 12px;
   }
-
   .project-card,
   .troubleshooting-item,
   .video-card {
     border-radius: 13px;
   }
-
   .project-card-sticker,
   .project-links a {
     border-radius: 7px;
   }
-
   .project-body h3 {
     font-size: 17px;
   }
-
   .card-bottom strong {
     font-size: 12px;
   }
-
   .card-bottom small,
   .card-bottom b {
     font-size: 11px;
   }
-
   .case-header {
     border-radius: 15px;
   }
-
   .case-heading > p {
     font-size: 15px;
   }
-
   .case-meta dt {
     font-size: 11px;
   }
-
   .architecture-figure {
     border-radius: 12px;
   }
-
   .architecture-figure figcaption a {
     font-size: 11px;
   }
-
   .case-overview-copy,
   .case-role {
     padding: 17px;
     border-radius: 13px;
   }
-
   .project-links a {
     font-size: 11px;
   }
-
   .troubleshooting-item h3 {
     font-size: 16px;
   }
-
   .troubleshooting-flow dt {
     font-size: 12px;
   }
-
   .timeline-card,
   .interest-card {
     border-radius: 15px;
   }
-
   .timeline-item small,
   .award-item small {
     font-size: 11px;
   }
-
   .timeline-item h3,
   .award-item h3 {
     font-size: 14px;
   }
-
   .contact-card {
     border-radius: 18px;
   }
-
   .contact-item {
     border-radius: 11px;
   }
-
   .contact-item small {
     font-size: 12px;
   }
-
   .contact-item b {
     font-size: 14px;
   }
