@@ -46,6 +46,9 @@ function render() {
     button.addEventListener('click', () => {
       document.querySelectorAll('.filter').forEach((item) => item.classList.remove('active'));
       button.classList.add('active');
+      document.querySelectorAll('.filter').forEach((item) => {
+        item.setAttribute('aria-pressed', String(item === button));
+      });
 
       const filter = button.dataset.filter;
       const filtered = filter === 'all' ? projects : projects.filter(item => {

@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T00:00:00Z",
+  "title": "Design System: Giyeol Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Soft Butter Yellow",
+        "canonical": "#F3E7AF",
+        "tonalRamp": ["#493E16", "#6B5A20", "#8B762A", "#AB9340", "#C9B35E", "#DFCC83", "#F0E3B6", "#FBF7E8"]
+      },
+      "neutral-bg": {
+        "role": "neutral",
+        "displayName": "Butter Cream",
+        "canonical": "#FAF8EF",
+        "tonalRamp": ["#3E3A2D", "#5F5946", "#80785E", "#A19877", "#BDB598", "#D5CFB8", "#EAE6D6", "#FBFAF5"]
+      },
+      "deep-brown": {
+        "role": "neutral",
+        "displayName": "Deep Brown",
+        "canonical": "#453B32",
+        "tonalRamp": ["#211A15", "#392E25", "#514337", "#695747", "#826C58", "#9E856D", "#BDA992", "#E0D1BF"]
+      },
+      "body-brown": {
+        "role": "neutral",
+        "displayName": "Warm Body Brown",
+        "canonical": "#50473E",
+        "tonalRamp": ["#251E18", "#3D332A", "#584B3F", "#705F50", "#897663", "#A48F78", "#C1AD96", "#E2D5C6"]
+      },
+      "muted-brown-text": {
+        "role": "neutral",
+        "displayName": "Contrast-Adjusted Muted Brown",
+        "canonical": "#756957",
+        "tonalRamp": ["#30291E", "#49402F", "#625743", "#7A6E57", "#95866D", "#B2A488", "#D0C3A9", "#EBE4D7"]
+      },
+      "quiet-brown-text": {
+        "role": "neutral",
+        "displayName": "Quiet Brown",
+        "canonical": "#786E60",
+        "tonalRamp": ["#332C23", "#4B4134", "#645747", "#7E705E", "#998A75", "#B5A68F", "#D1C5B2", "#ECE6DC"]
+      },
+      "warm-beige": {
+        "role": "neutral",
+        "displayName": "Warm Beige",
+        "canonical": "#DED6C4",
+        "tonalRamp": ["#423B2D", "#645B48", "#837962", "#A2977C", "#B9AF96", "#CEC5B0", "#E2DCCD", "#F7F5EF"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "canonical": "#FFFEFA",
+        "tonalRamp": ["#45443C", "#68675D", "#89887E", "#AAA99F", "#C4C3B9", "#D8D7CE", "#ECEBE4", "#FFFEFA"]
+      },
+      "warm-paper": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "#F6F1DF",
+        "tonalRamp": ["#3B3729", "#5D5742", "#7D7558", "#9C9270", "#B6AC8B", "#CEC4A5", "#E3DBC4", "#F9F6EC"]
+      },
+      "pinned-muted-brown": {
+        "role": "neutral",
+        "displayName": "Pinned Muted Brown",
+        "canonical": "#91816D",
+        "tonalRamp": ["#3A3023", "#554735", "#6F5E47", "#89765B", "#A08E73", "#B8A88F", "#D1C4B0", "#EEE8DF"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Home Greeting",
+        "purpose": "The concise name-led greeting in the integrated portrait hero."
+      },
+      "headline": {
+        "displayName": "Page Headline",
+        "purpose": "Page and project-detail titles."
+      },
+      "title": {
+        "displayName": "Section Title",
+        "purpose": "Showcase, section, and group headings."
+      },
+      "body": {
+        "displayName": "Body Copy",
+        "purpose": "Visible biography, project context, and explanatory content."
+      },
+      "label": {
+        "displayName": "Interface Label",
+        "purpose": "Navigation, filters, chips, and compact metadata."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-ambient",
+        "value": "0 16px 38px rgb(69 59 50 / 8%)",
+        "purpose": "General framed card separation."
+      },
+      {
+        "name": "project-card-rest",
+        "value": "0 10px 24px rgb(69 59 50 / 6%)",
+        "purpose": "Featured and full project previews at rest."
+      },
+      {
+        "name": "project-card-hover",
+        "value": "0 18px 34px rgb(69 59 50 / 12%)",
+        "purpose": "Lifted interactive project-card state."
+      },
+      {
+        "name": "portrait-lift",
+        "value": "0 18px 38px rgb(69 59 50 / 14%)",
+        "purpose": "The nested, tilted portrait card in the home hero."
+      },
+      {
+        "name": "small-card",
+        "value": "0 8px 20px rgb(69 59 50 / 5%)",
+        "purpose": "Skill, troubleshooting, timeline, and video cards."
+      },
+      {
+        "name": "mobile-menu",
+        "value": "0 14px 28px rgb(69 59 50 / 12%)",
+        "purpose": "Expanded mobile navigation panel."
+      }
+    ],
+    "motion": [
+      {
+        "name": "short-ui-transition",
+        "value": ".16s ease",
+        "purpose": "Short color, underline, and interface-state changes."
+      },
+      {
+        "name": "control-hover",
+        "value": ".18s ease",
+        "purpose": "Button, navigation, and small control feedback."
+      },
+      {
+        "name": "project-image-hover",
+        "value": ".24s ease",
+        "purpose": "Subtle project-art image scale response."
+      },
+      {
+        "name": "portrait-settle",
+        "value": ".35s cubic-bezier(.2,.8,.2,1)",
+        "purpose": "Portrait-card hover rotation and lift."
+      },
+      {
+        "name": "reduced-motion",
+        "value": ".01ms",
+        "purpose": "Reduced-motion override for transitions, animations, and smooth scrolling."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide-to-two-column",
+        "value": "1100px"
+      },
+      {
+        "name": "tablet-composition",
+        "value": "820px"
+      },
+      {
+        "name": "mobile",
+        "value": "640px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Deep-brown pill action for the main home and page-route actions.",
+      "html": "<a class=\"ds-primary\" href=\"#projects\">프로젝트 둘러보기</a>",
+      "css": ".ds-primary { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 0 20px; border: 1px solid var(--ink, #453B32); border-radius: 999px; background: var(--ink, #453B32); color: var(--page, #FAF8EF); font: 750 14px Pretendard, sans-serif; text-decoration: none; transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease; } .ds-primary:hover { transform: translateY(-3px); background: #302923; box-shadow: 0 8px 18px rgb(69 59 50 / 15%); } .ds-primary:focus-visible { outline: 3px solid var(--ink, #453B32); outline-offset: 4px; }"
+    },
+    {
+      "name": "Secondary Action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Paper-white pill action paired with the primary hero action.",
+      "html": "<a class=\"ds-secondary\" href=\"#about\">저를 더 알아보기</a>",
+      "css": ".ds-secondary { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 0 20px; border: 1px solid var(--ink, #453B32); border-radius: 999px; background: var(--paper, #FFFEFA); color: var(--ink, #453B32); font: 750 14px Pretendard, sans-serif; text-decoration: none; transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease; } .ds-secondary:hover { transform: translateY(-3px); background: var(--butter, #F3E7AF); box-shadow: 0 8px 18px rgb(69 59 50 / 15%); } .ds-secondary:focus-visible { outline: 3px solid var(--ink, #453B32); outline-offset: 4px; }"
+    },
+    {
+      "name": "Masthead Navigation",
+      "kind": "nav",
+      "description": "Sticky rounded route navigation with an active deep-brown pill and compact menu at mobile width.",
+      "html": "<header class=\"ds-masthead\"><a class=\"ds-wordmark\" href=\"#\">Giyeol<span>.</span></a><nav class=\"ds-nav\"><a href=\"#home\">홈</a><a class=\"ds-current\" href=\"#projects\" aria-current=\"page\">프로젝트</a><a href=\"#experience\">경험</a></nav><a class=\"ds-github\" href=\"#github\">GitHub</a></header>",
+      "css": ".ds-masthead { display: flex; min-height: 82px; align-items: center; gap: 24px; background: var(--page, #FAF8EF); font-family: Pretendard, sans-serif; } .ds-wordmark { color: var(--ink, #453B32); font-size: 25px; font-weight: 850; letter-spacing: -.055em; text-decoration: none; } .ds-wordmark span { color: var(--pinned-muted-brown, #91816D); } .ds-nav { display: flex; align-items: center; gap: 4px; margin-left: auto; padding: 5px; border: 1px solid var(--line, #DED6C4); border-radius: 999px; background: var(--paper, #FFFEFA); } .ds-nav a { display: inline-flex; min-height: 42px; align-items: center; padding: 0 15px; border-radius: 999px; color: var(--body, #50473E); font-size: 13px; font-weight: 650; text-decoration: none; } .ds-nav a:hover { background: var(--paper-warm, #F6F1DF); color: var(--ink, #453B32); } .ds-nav .ds-current { background: var(--ink, #453B32); color: var(--page, #FAF8EF); } .ds-github { display: inline-flex; min-height: 42px; align-items: center; padding: 0 17px; border: 1px solid var(--ink, #453B32); border-radius: 999px; background: var(--butter, #F3E7AF); color: var(--ink, #453B32); font-size: 13px; font-weight: 750; text-decoration: none; } .ds-masthead a:focus-visible { outline: 3px solid var(--ink, #453B32); outline-offset: 4px; }"
+    },
+    {
+      "name": "Architecture Project Preview",
+      "kind": "card",
+      "refersTo": "project-preview",
+      "description": "Rounded, image-led project link with a framed architecture well and factual title/subtitle metadata.",
+      "html": "<a class=\"ds-project\" href=\"#project-detail\"><span class=\"ds-art\" aria-hidden=\"true\"></span><span class=\"ds-period\">2026.04 — 2026.07</span><strong>AI-SRE Console</strong><span class=\"ds-summary\">AI 기반 클라우드 운영 플랫폼</span><span class=\"ds-more\">프로젝트 보기 ↗</span></a>",
+      "css": ".ds-project { display: flex; min-width: 0; flex-direction: column; overflow: hidden; border: 1px solid var(--line, #DED6C4); border-radius: 22px; background: var(--paper, #FFFEFA); color: var(--ink, #453B32); box-shadow: 0 10px 24px rgb(69 59 50 / 6%); text-decoration: none; transition: transform .22s cubic-bezier(.2,.8,.2,1), box-shadow .22s ease; } .ds-project:hover { transform: translateY(-5px) rotate(-.35deg); box-shadow: 0 18px 34px rgb(69 59 50 / 12%); } .ds-project:focus-visible { outline: 3px solid var(--ink, #453B32); outline-offset: 4px; } .ds-art { display: block; aspect-ratio: 1.48; margin: 15px; border-radius: 12px; background: var(--paper-warm, #F6F1DF); } .ds-period { margin: 0 19px 8px; color: var(--muted, #756957); font-size: 11px; } .ds-project strong { margin: 0 19px 6px; font-size: 18px; font-weight: 800; letter-spacing: -.025em; } .ds-summary { margin: 0 19px 16px; color: var(--body, #50473E); font-size: 13px; line-height: 1.6; } .ds-more { margin: auto 19px 19px; font-size: 12px; font-weight: 750; }"
+    },
+    {
+      "name": "Skill Chip",
+      "kind": "chip",
+      "refersTo": "skill-chip",
+      "description": "Wrapping technology label set inside a softly tinted skill-group card.",
+      "html": "<span class=\"ds-skill-chip\">Terraform</span>",
+      "css": ".ds-skill-chip { display: inline-flex; min-height: 30px; align-items: center; padding: 6px 10px; border: 1px solid rgb(69 59 50 / 15%); border-radius: 999px; background: rgb(255 254 250 / 76%); color: var(--body, #50473E); font: 650 12px/1.3 Pretendard, sans-serif; } .ds-skill-chip:focus-visible { outline: 3px solid var(--ink, #453B32); outline-offset: 3px; }"
+    },
+    {
+      "name": "Contact Channel",
+      "kind": "card",
+      "refersTo": "contact-panel",
+      "description": "Butter link card nested inside the deep-brown contact panel.",
+      "html": "<section class=\"ds-contact\"><h2>연락처</h2><a class=\"ds-channel\" href=\"mailto:example@example.com\"><span><small>이메일</small><b>이메일 주소</b></span><i aria-hidden=\"true\">↗</i></a></section>",
+      "css": ".ds-contact { padding: 28px; border-radius: 32px; background: var(--ink, #453B32); color: var(--page, #FAF8EF); font-family: Pretendard, sans-serif; } .ds-contact h2 { margin: 0 0 16px; color: var(--page, #FAF8EF); font-size: 28px; font-weight: 820; } .ds-channel { display: flex; min-width: 0; align-items: center; justify-content: space-between; gap: 12px; padding: 19px; border: 1px solid rgb(69 59 50 / 12%); border-radius: 20px; background: var(--butter, #F3E7AF); color: var(--ink, #453B32); text-decoration: none; transition: transform .18s ease, background-color .18s ease; } .ds-channel:hover { transform: translateX(4px); background: var(--paper, #FFFEFA); } .ds-channel:focus-visible { outline: 3px solid var(--page, #FAF8EF); outline-offset: 4px; } .ds-channel span { display: grid; gap: 6px; } .ds-channel small { color: var(--muted, #756957); font-size: 11px; font-weight: 700; } .ds-channel b { overflow-wrap: anywhere; font-size: 16px; font-weight: 800; } .ds-channel i { display: grid; width: 36px; height: 36px; flex: 0 0 auto; place-items: center; border: 1px solid rgb(69 59 50 / 20%); border-radius: 50%; font-style: normal; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Creator's Corner",
+    "overview": "This is a personal developer's corner, not a document to file. The creator and his work lead: a concise greeting and familiar portrait sit together in a generous butter-yellow hero, followed immediately by actual project evidence. The pages keep their Korean-first voice, established English technical names, and factual source content.\n\nThe visual language is warm, expressive, and composed from soft color fields, rounded image-led cards, compact labels, and open copy. Cream, butter, paper, and deep-brown panels vary the rhythm between sections; cards carry architecture, skills, education, and awards without turning the whole site into repeated thin-line document scaffolding. The existing Giyeol wordmark and supplied portfolio imagery remain recognizable and real.",
+    "keyCharacteristics": [
+      "Butter yellow is a substantial surface as well as a small label accent.",
+      "Original portrait, architecture diagrams, and award scans are the visual evidence.",
+      "Rounded cards and alternating cream/yellow/brown panels give each section its own beat.",
+      "Short, direct headings sit beside visible factual supporting copy."
+    ],
+    "rules": [
+      {
+        "name": "The Butter-Field Rule",
+        "body": "Soft Butter Yellow may be a broad, confident panel fill; do not reduce it to tiny highlights or replace the pinned palette.",
+        "section": "colors"
+      },
+      {
+        "name": "The Contrast-Adjusted Copy Rule",
+        "body": "Use the darkened brown text values for secondary copy when needed for legibility; do not use the lighter pinned muted-brown swatch as small body text.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Sans Rule",
+        "body": "Use Pretendard and its sans-serif fallbacks for headings, body, and interface labels; keep the existing Giyeol wordmark recognizable without introducing a separate editorial typeface.",
+        "section": "typography"
+      },
+      {
+        "name": "The Evidence-First Rule",
+        "body": "Use the supplied portrait and original architecture/award assets in their existing roles; keep their links and factual captions inspectable rather than substituting decorative or invented imagery.",
+        "section": "layout"
+      },
+      {
+        "name": "The Tactile-Card Rule",
+        "body": "Use soft, low-opacity shadows to separate rounded cards and evidence; keep large color panels mostly flat and avoid turning every section into a floating tile.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the user-pinned cream, butter yellow, deep brown, muted brown, and warm beige palette intact.",
+      "Do preserve the concise Korean greeting while keeping the original role sentence and bio visible as supporting copy.",
+      "Do lead project browsing with the three real architecture-image previews and preserve factual source wording, roles, dates, and links.",
+      "Do use varied rounded evidence cards and soft cream/yellow/brown panels for skills, education, awards, and contact.",
+      "Do preserve keyboard-visible focus, readable contrast, responsive behavior, reduced-motion support, and meaningful alt text."
+    ],
+    "donts": [
+      "Don't revive the superseded Field Folio/document-first treatment or repeat fine horizontal rules as the primary page structure.",
+      "Don't replace the supplied portrait, architecture diagrams, award scans, or video links with invented imagery or claims.",
+      "Don't crop technical diagrams or certificate scans into decorative thumbnails; keep evidence contained and inspectable.",
+      "Don't use the pinned muted-brown swatch for small explanatory copy where the contrast-adjusted text colors are used.",
+      "Don't add unsupported proficiency ratings, employment history, outcomes, or testimonials."
+    ]
+  }
+}
