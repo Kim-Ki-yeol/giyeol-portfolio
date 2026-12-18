@@ -1,7 +1,7 @@
 // 개인정보, 학력, 수상 내역은 이 파일에서 수정하세요.
 export const profile = {
   name: '김기열',
-  title: 'Cloud / DevOps / AI',
+  title: 'AI / Cloud Engineer',
   email: 'rlarlduf9435@gmail.com',
   github: 'https://github.com/Kim-Ki-yeol',
   photo: 'profile-photo.jpg'
@@ -34,13 +34,13 @@ export const awards = [
 export const skills = [
   { group: 'Programming / Data', items: 'Python · pandas · Matplotlib' },
   { group: 'AI / LLM', items: 'LangChain · RAG · AI Agent · MCP · OpenAI API' },
-  { group: 'Web / Database', items: 'REST API · OAuth · SQLite · MySQL' },
-  { group: 'Cloud / Container', items: 'AWS (EKS, EC2, VPC, ALB, RDS) · Docker · K3s' },
+  { group: 'Web / Database', items: 'REST API · Webhook · SQLite · MySQL' },
+  { group: 'Cloud / Container', items: 'AWS (EC2, VPC, ALB, RDS) · Docker' },
   { group: 'IaC / CI/CD', items: 'Terraform · Ansible · GitHub Actions · Argo CD' },
   { group: 'Monitoring', items: 'Prometheus · Grafana · Loki' }
 ];
 
 export const certifications = [
   { date: '2026.11', title: 'AWS Certified AI Practitioner', detail: 'AWS' },
-  { date: '2026.11', title: 'AI Literacy (생성형 AI 활용 Level 1)', detail: 'SK AX · 시험 합격' }
+  { date: '2026.11', title: 'AI Literacy (생성형 AI 활용 Level 1)', detail: 'SK AX' }
 ];
